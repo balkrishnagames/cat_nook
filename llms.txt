@@ -1,0 +1,27 @@
+# Cat Nook
+
+> Place one cat in every row, every column and every coloured nook. Two cats never touch, not even diagonally. Every board is solved by logic, never by guessing.
+
+Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.google.com/store/apps/details?id=com.balkrishna.catnook
+
+## Features
+- Always solvable by logic: A solver checks every board before you see it. There is always a next step you can reason out.
+- Hints that explain: A hint shows the next step and tells you why, so you start spotting the patterns yourself.
+- From Kitten to Feral: Five difficulty bands, from gentle 5x5 boards to tough 10x10 ones, plus a daily puzzle.
+- Plays offline: No internet, no account and no sign-in. Undo and notes are free.
+
+## Questions
+- Is Cat Nook free? Yes. Cat Nook is free to play and shows an ad every third level, never in the middle of a puzzle and never when you restart.
+- What are the rules? Place one cat in every row, every column and every coloured nook. Two cats can never touch, not even diagonally.
+- Will I ever have to guess? No. A solver checks every board before you see it, so there is always a next step you can work out by logic.
+- How hard does it get? There are five difficulty bands, Kitten, Cosy, Clever, Crafty and Feral, from gentle 5x5 boards to tough 10x10 ones.
+- Can I play offline? Yes. Puzzles are made on your phone, with no internet, account or sign-in.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/cat_nook/privacy.html)
+- [Terms](https://balkrishnagames.github.io/cat_nook/terms.html)
+- [Delete account](https://balkrishnagames.github.io/cat_nook/delete-account.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
